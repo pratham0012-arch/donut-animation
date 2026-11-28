@@ -1,0 +1,13 @@
+{
+  "name": "quick-bite-canteen",
+  "version": "2.1.0",
+  "description": "Quick Bite canteen ordering site with a real backend (Node + SQLite, no dependencies)",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "set-password": "node --no-warnings server.js --set-password",
+    "test": "node --no-warnings test.js"
+  },
+  "license": "MIT"
+}
